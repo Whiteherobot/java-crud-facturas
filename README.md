@@ -70,3 +70,7 @@ quitó por no tener una licencia clara.
 - Gabriela Rocano
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
